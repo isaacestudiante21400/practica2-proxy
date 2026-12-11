@@ -8,21 +8,21 @@
 
 ![nginx -t en rundash-proxy](capturas/1b.png)
 
-## 3. Puertos expuestos (`docker port`)
+## 3. Acceso a planes.daw
 
-![docker port](capturas/2.png)
+![planes.daw](capturas/2.png)
 
-## 4. Intento de conexión directa al backend
+## 4. Acceso a puertos.daw
 
-![Conexión directa fallida](capturas/2b.png)
+![puertos.daw](capturas/2b.png)
 
-## 5. Acceso a planes.daw
+## 5. Puertos expuestos (`docker port`)
 
-![planes.daw](capturas/3.png)
+![docker port](capturas/3.png)
 
-## 6. Acceso a puertos.daw
+## 6. Intento de conexión directa al backend
 
-![puertos.daw](capturas/4.png)
+![Conexión directa fallida](capturas/4.png)
 
 ## 7. Logs del proxy y del backend
 
